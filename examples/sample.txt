@@ -1,0 +1,2 @@
+This document is CONFIDENTIAL. It describes a critical failure in the system. The risk is high.
+Urgent attention is required.

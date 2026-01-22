@@ -1,0 +1,11 @@
+- name: "Critical Failure"
+  condition_pattern: "(?i)critical failure"
+  risk_weight: 50.0
+
+- name: "Confidential Data"
+  condition_pattern: "(?i)confidential"
+  risk_weight: 25.0
+
+- name: "Urgent Action"
+  condition_pattern: "(?i)urgent"
+  risk_weight: 15.0
